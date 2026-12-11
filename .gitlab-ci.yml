@@ -1,0 +1,10 @@
+deploy-docs:
+  image: python:3.12-slim
+  stage: deploy
+  script:
+    - python -m pip install -r requirements-docs.txt
+    - python -m mkdocs build --strict
+  pages:
+    publish: site
+  rules:
+    - if: '$CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH'
