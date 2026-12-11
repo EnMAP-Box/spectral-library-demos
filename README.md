@@ -1,4 +1,6 @@
-# EnMAP-Box Spectral Library Demo Repository
+# Spectral Library Examples
+
+![EnMAP-Box logo beside an aerial illustration of grassland, rock, and water with schematic spectral reflectance curves](assets/spectral-library-banner.png)
 
 The aim of this repository is to provide a collection of exemplary spectral libraries that can be 
 used to demonstrate the functionality of the EnMAP-Box.
