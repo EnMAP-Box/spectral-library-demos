@@ -4,14 +4,25 @@
 # Spectral Library Examples
 
 
-The aim of this repository is to provide a collection of exemplary spectral libraries that can be 
-used to demonstrate the functionality of the EnMAP-Box.
+This repository provides a collection of exemplary spectral libraries, that can be 
+used to demonstrate features of the EnMAP-Box.
 
-The profiles have been collected by different research groups, in different projects, using different
-methods, instruments and procedures. This data is provided "as is" in the `<example>/input` directory. 
+The example (within the `examples/` folder) have been collected by different research groups, in different projects, using different
+methods, instruments and sampling setups. 
+The data is provided "as is" within a `examples/<example name>/input` directory.
 
-We plan to provide for each example a `description.md` that explains,
-how the data can be imported into QGIS and the EnMAP-Box. If possible, we provide
+
+| File / Folder   | Description   |
+|---|---|
+| `input`  | Folder with input data, 'as is' |
+| `output`  | Folder with data that can be opended in EnMAP-Box  |
+| `description.md`  | Description of steps how to import the input data into the EnMAP-Box  |
+| `.assets`  | Images and other resources used within the `description.md`  |
+
+
+
+In the `description.md` we aim to provide a step-to-step guide 
+how the data can be imported into QGIS and the EnMAP-Box. If possible, this includes
 
 * [ ] a step-to-step guide using the EnMAP-Box GUI
 * [ ] a CLI script

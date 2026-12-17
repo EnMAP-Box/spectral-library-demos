@@ -66,7 +66,7 @@ The `enmapbox:importspectralprofiles` algorithm can be used
    ![Screenshot import spectral profiles algorithm in QGIS GUI](.assets/img_processingalg_gui.png)
 
 
-The output created by the algorithm contists of a `spectral_library.gpkg` and a `spectral_library.qml` file.
+The output created by the algorithm consists of a `spectral_library.gpkg` and a `spectral_library.qml` file.
 The `spectral_library.gpkg` contains the data that was read from the *.sig files, which is stored in the following fields: 
 
 ![](.assets/img_spectral_library_fields.png)
